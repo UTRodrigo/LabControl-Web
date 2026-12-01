@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 
 import { AuthContext } from './AuthContext';
+import { setUnauthorizedHandler } from '../services/api';
 
 import {
   login,
@@ -18,6 +19,20 @@ export default function AuthProvider({ children }) {
   const [user, setUser] = useState(null);
   const [token, setToken] = useState(null);
   const [loading, setLoading] = useState(true);
+
+useEffect(() => {
+  setUnauthorizedHandler((failedToken) => {
+    if (getToken() !== failedToken) return;
+
+    removeToken();
+    setToken(null);
+    setUser(null);
+  });
+
+  return () => {
+    setUnauthorizedHandler(null);
+  };
+}, []);
 
   // Restaurar sesión al cargar la página
   useEffect(() => {
