@@ -10,8 +10,11 @@ import {
 } from '../services/computers';
 import ComputerCard from '../components/ComputerCard';
 import ComputerForm from '../components/ComputerForm';
+import AssignmentForm from '../components/AssignmentForm';
+import { createAssignment } from '../services/assignment';
 
 import '../styles/computers.css';
+import '../styles/assignments.css';
 
 export default function Computers() {
     const { token, user } = useAuth();
@@ -35,6 +38,8 @@ export default function Computers() {
     const [actionBusy, setActionBusy] = useState(false);
     const [actionError, setActionError] = useState('');
     const [success, setSuccess] = useState('');
+
+    const [selectedComputer, setSelectedComputer] = useState(null);
 
     // Consultar laboratorios existentes
     useEffect(() => {
@@ -180,6 +185,33 @@ export default function Computers() {
         } finally {
             setActionBusy(false);
         }
+    };
+
+
+    const handleAssignComputer = async (payload) => {
+        if (!token || !user || !selectedComputer) {
+            throw new Error('No existe una sesión válida.');
+        }
+
+        if (selectedComputer.estatus !== 'DISPONIBLE') {
+            throw new Error('La computadora no está disponible.');
+        }
+
+        setSuccess('');
+        setActionError('');
+
+        await createAssignment(token, {
+            computerId: selectedComputer.id,
+            userId: user.id,
+            materia: payload.materia,
+            horasUso: payload.horasUso,
+        });
+
+        setSelectedComputer(null);
+
+        setSuccess('Computadora asignada correctamente.');
+
+        handleRefresh();
     };
 
 
@@ -343,6 +375,7 @@ export default function Computers() {
                                         busy={actionBusy || loading}
                                         onEdit={(computer) => setEditor({ computer })}
                                         onChangeStatus={handleChangeStatus}
+                                        onAssign={setSelectedComputer}
                                     />
                                 ))}
                             </div>
@@ -355,6 +388,13 @@ export default function Computers() {
                     computer={editor.computer}
                     onSave={handleSaveComputer}
                     onClose={() => setEditor(null)}
+                />
+            )}
+            {selectedComputer && (
+                <AssignmentForm
+                    computer={selectedComputer}
+                    onSave={handleAssignComputer}
+                    onClose={() => setSelectedComputer(null)}
                 />
             )}
         </div>

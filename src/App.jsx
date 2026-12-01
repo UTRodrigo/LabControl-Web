@@ -7,6 +7,7 @@ import Register from './pages/Register';
 import Dashboard from './pages/Dashboard';
 import Computers from './pages/Computers';
 import Equipment from './pages/Equipment';
+import Assignments from './pages/Assignments';
 
 import ProtectedRoute from './components/ProtectedRoute';
 import PublicRoute from './components/PublicRoute';
@@ -72,6 +73,15 @@ export default function App() {
         element={
           <ProtectedRoute>
             <Equipment />
+          </ProtectedRoute>
+        }
+      />
+
+      <Route
+        path="/assignments"
+        element={
+          <ProtectedRoute>
+            <Assignments />
           </ProtectedRoute>
         }
       />

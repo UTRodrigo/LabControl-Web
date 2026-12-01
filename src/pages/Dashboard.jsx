@@ -129,6 +129,29 @@ export default function Dashboard() {
                                 Ver periféricos
                             </span>
                         </Link>
+
+
+                        <Link to="/assignments" className="module-card">
+                            <span className="module-tag">
+                                CONTROL DE LABORATORIOS
+                            </span>
+
+                            <h4>
+                                {user.rol === 'ADMIN'
+                                    ? 'Monitor de asignaciones'
+                                    : 'Mi sesión activa'}
+                            </h4>
+
+                            <p>
+                                {user.rol === 'ADMIN'
+                                    ? 'Consulta y libera las estaciones ocupadas.'
+                                    : 'Consulta tu computadora asignada y finaliza tu sesión de laboratorio.'}
+                            </p>
+
+                            <span className="module-link">
+                                Ver asignaciones →
+                            </span>
+                        </Link>
                     </div>
                 </section>
             </main>

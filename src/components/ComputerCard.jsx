@@ -3,6 +3,7 @@ export default function ComputerCard({
     isAdmin = false,
     onEdit,
     onChangeStatus,
+    onAssign,
     busy = false,
 }) {
     const isOccupied = computer.estatus === 'OCUPADA';
@@ -50,6 +51,18 @@ export default function ComputerCard({
                 )}
             </div>
 
+            {isAvailable && onAssign && (
+                <div className="computer-card-actions">
+                    <button
+                        type="button"
+                        className="computer-button"
+                        onClick={() => onAssign(computer)}
+                        disabled={busy}
+                    >
+                        Asignar computadora
+                    </button>
+                </div>
+            )}
 
             {isAdmin && (
                 <div className="computer-card-actions">
