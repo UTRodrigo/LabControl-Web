@@ -149,7 +149,7 @@ export default function Dashboard() {
                             </p>
 
                             <span className="module-link">
-                                Ver asignaciones →
+                                Ver asignaciones
                             </span>
                         </Link>
 
@@ -168,7 +168,7 @@ export default function Dashboard() {
                                 </p>
 
                                 <span className="module-link">
-                                    Ver usuarios →
+                                    Ver usuarios
                                 </span>
                             </Link>
                         )}
