@@ -2,9 +2,10 @@ import { Routes, Route, Navigate } from 'react-router-dom';
 
 import { useAuth } from './hooks/useAuth';
 
-import Login from './pages/Login';
+import Login from './pages/login';
 import Register from './pages/Register';
 import Dashboard from './pages/Dashboard';
+import Computers from './pages/Computers';
 
 import ProtectedRoute from './components/ProtectedRoute';
 import PublicRoute from './components/PublicRoute';
@@ -52,6 +53,15 @@ export default function App() {
         element={
           <ProtectedRoute>
             <Dashboard />
+          </ProtectedRoute>
+        }
+      />
+
+      <Route
+        path="/computers"
+        element={
+          <ProtectedRoute>
+            <Computers />
           </ProtectedRoute>
         }
       />
