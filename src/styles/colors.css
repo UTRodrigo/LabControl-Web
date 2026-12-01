@@ -1,0 +1,18 @@
+
+:root {
+  --color-primary: #173A70;
+  --color-primary-dark: #10294F;
+  --color-secondary: #C62835;
+  --color-accent: #16A6A1;
+
+  --color-background: #F4F6F9;
+  --color-surface: #FFFFFF;
+
+  --color-text: #27364B;
+  --color-text-secondary: #64748B;
+  --color-border: #CBD5E1;
+
+  --color-success: #087F7B;
+  --color-error: #C62835;
+  --color-white: #FFFFFF;
+}
