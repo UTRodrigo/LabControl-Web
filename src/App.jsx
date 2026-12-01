@@ -6,6 +6,7 @@ import Login from './pages/login';
 import Register from './pages/Register';
 import Dashboard from './pages/Dashboard';
 import Computers from './pages/Computers';
+import Equipment from './pages/Equipment';
 
 import ProtectedRoute from './components/ProtectedRoute';
 import PublicRoute from './components/PublicRoute';
@@ -62,6 +63,15 @@ export default function App() {
         element={
           <ProtectedRoute>
             <Computers />
+          </ProtectedRoute>
+        }
+      />
+
+      <Route
+        path="/equipment"
+        element={
+          <ProtectedRoute>
+            <Equipment />
           </ProtectedRoute>
         }
       />
