@@ -152,6 +152,26 @@ export default function Dashboard() {
                                 Ver asignaciones →
                             </span>
                         </Link>
+
+
+                        {user.rol === 'ADMIN' && (
+                            <Link to="/users" className="module-card">
+                                <span className="module-tag">
+                                    ADMINISTRACIÓN
+                                </span>
+
+                                <h4>Gestión de usuarios</h4>
+
+                                <p>
+                                    Consulta los usuarios registrados y administra
+                                    sus roles dentro del sistema.
+                                </p>
+
+                                <span className="module-link">
+                                    Ver usuarios →
+                                </span>
+                            </Link>
+                        )}
                     </div>
                 </section>
             </main>

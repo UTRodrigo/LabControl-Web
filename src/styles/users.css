@@ -1,0 +1,90 @@
+
+.users-search {
+  padding: 20px;
+  margin-bottom: 20px;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+}
+
+.users-table-container {
+  overflow-x: auto;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+}
+
+.users-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 14px;
+}
+
+.users-table th {
+  padding: 16px;
+  background-color: #edf2f8;
+  color: var(--color-primary);
+  white-space: nowrap;
+}
+
+.users-table td {
+  padding: 16px;
+  border-bottom: 1px solid var(--color-border);
+  color: var(--color-text);
+}
+
+.users-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.users-table tbody tr:hover {
+  background-color: var(--color-background);
+}
+
+.users-table button {
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.user-status,
+.user-role {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.user-status.active {
+  color: var(--color-success);
+  background-color: #e7f7f5;
+}
+
+.user-status.inactive {
+  color: var(--color-error);
+  background-color: #fff1f2;
+}
+
+.user-role {
+  color: var(--color-primary);
+  background-color: #edf2f8;
+}
+
+.current-user {
+  display: block;
+  margin-top: 5px;
+  color: var(--color-text-secondary);
+}
+
+@media (max-width: 600px) {
+  .users-table th,
+  .users-table td {
+    padding: 12px;
+  }
+
+  .users-search {
+    padding: 15px;
+  }
+}

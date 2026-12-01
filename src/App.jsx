@@ -8,6 +8,8 @@ import Dashboard from './pages/Dashboard';
 import Computers from './pages/Computers';
 import Equipment from './pages/Equipment';
 import Assignments from './pages/Assignments';
+import Users from './pages/Users';
+import AdminRoute from './components/AdminRoute';
 
 import ProtectedRoute from './components/ProtectedRoute';
 import PublicRoute from './components/PublicRoute';
@@ -83,6 +85,15 @@ export default function App() {
           <ProtectedRoute>
             <Assignments />
           </ProtectedRoute>
+        }
+      />
+
+      <Route
+        path="/users"
+        element={
+          <AdminRoute>
+            <Users />
+          </AdminRoute>
         }
       />
 
