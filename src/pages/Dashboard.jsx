@@ -112,6 +112,23 @@ export default function Dashboard() {
                                 Ver computadoras
                             </span>
                         </Link>
+
+                        <Link to="/equipment" className="module-card">
+                            <span className="module-tag">
+                                INVENTARIO
+                            </span>
+
+                            <h4>Periféricos</h4>
+
+                            <p>
+                                Consulta los equipos complementarios,
+                                sus características y estados.
+                            </p>
+
+                            <span className="module-link">
+                                Ver periféricos
+                            </span>
+                        </Link>
                     </div>
                 </section>
             </main>
