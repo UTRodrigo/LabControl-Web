@@ -1,0 +1,58 @@
+
+.assignment-summary {
+  padding: 16px;
+  margin-bottom: 22px;
+  background-color: var(--color-background);
+  border-left: 4px solid var(--color-accent);
+  border-radius: 8px;
+}
+
+.assignment-summary strong {
+  color: var(--color-primary);
+  font-size: 18px;
+}
+
+.assignment-summary p {
+  color: var(--color-text-secondary);
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.assignment-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 20px 0;
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+.assignment-checkbox input {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--color-primary);
+}
+
+.computer-status.asignada {
+  background-color: #e7f7f5;
+  color: var(--color-success);
+}
+
+.computer-status.liberada {
+  background-color: #edf2f8;
+  color: var(--color-primary);
+}
+
+.assignment-release-button {
+  width: 100%;
+  padding: 12px;
+  background-color: var(--color-secondary);
+  color: var(--color-white);
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.assignment-release-button:hover:not(:disabled) {
+  background-color: #a8202c;
+}

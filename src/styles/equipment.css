@@ -1,0 +1,29 @@
+/* Estados adicionales de periféricos */
+
+.computer-status.en_uso {
+  background-color: #edf2f8;
+  color: var(--color-primary);
+}
+
+.computer-status.baja {
+  background-color: #fff1f2;
+  color: var(--color-error);
+}
+
+/* Filtros de periféricos */
+
+.equipment-filters {
+  grid-template-columns: 2fr 1fr 1fr 1fr auto;
+}
+
+@media (max-width: 1200px) {
+  .equipment-filters {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .equipment-filters {
+    grid-template-columns: 1fr;
+  }
+}
