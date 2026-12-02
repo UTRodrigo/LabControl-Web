@@ -1,16 +1,86 @@
-# React + Vite
+# LabControl Web
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Sistema de Control de Laboratorios de Cómputo.
 
-Currently, two official plugins are available:
+Proyecto Final Integrador Transversal — Universidad Tecnológica El Retoño (UTR).
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Desarrollador
 
-## React Compiler
+- Rodrigo Zamacona De la Concha
+- ID: 4256
+- Ingeniería en Desarrollo y Gestión de Software
+- 9.º Cuatrimestre
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Descripción
 
-## Expanding the ESLint configuration
+Aplicación web para la consulta, administración y asignación de computadoras y periféricos dentro de laboratorios universitarios, mediante el consumo de una API REST con autenticación JWT.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Tecnologías
+
+- React JS
+- Vite
+- React Router DOM
+- JavaScript
+- CSS
+- REST API y JWT
+- Git y GitHub
+- Vercel
+
+## Funcionalidades
+
+- Registro e inicio de sesión.
+- Autenticación mediante doble token.
+- Rutas protegidas y control de roles.
+- Catálogo de computadoras y periféricos.
+- Búsqueda y filtros.
+- Registro y administración de computadoras.
+- Registro de periféricos.
+- Asignación y liberación de computadoras.
+- Reporte de fallas y mantenimiento.
+- Monitor de asignaciones para administradores.
+- Gestión de usuarios y roles.
+- Diseño responsivo inspirado en la identidad visual de la UTR.
+
+## Instalación
+
+```bash
+npm ci
+```
+
+Crear un archivo `.env` tomando como referencia `.env.example` y configurar las variables proporcionadas para el proyecto.
+
+## Variables de entorno
+
+- `VITE_API_BASE_URL`
+- `VITE_API_APP_TOKEN`
+
+## Ejecución en desarrollo
+
+```bash
+npm run dev
+```
+
+## Validación y compilación
+
+```bash
+npm run lint
+npm run build
+```
+
+## Despliegue
+
+La aplicación está preparada para su despliegue en Vercel utilizando el framework Vite.
+
+- Build Command: `npm run build`
+- Output Directory: `dist`
+- Production Branch: `main`
+
+El archivo `vercel.json` configura las redirecciones necesarias para el funcionamiento de las rutas de la SPA.
+
+## Control de versiones
+
+Metodología GitFlow mediante ramas `main`, `develop`, `feature/*` y `fix/*`, con commits y Pull Requests documentados.
+
+## Aplicación móvil
+
+https://github.com/UTRodrigo/LabControl-Mobile
